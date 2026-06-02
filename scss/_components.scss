@@ -1,0 +1,80 @@
+@use 'vars' as v;
+
+.flex-container {
+    display: flex;
+    align-items: center;
+}
+
+.section {
+    padding: v.$main-section-padding 0;
+
+    @media screen and (max-width: 768px) {
+        padding: calc(v.$main-section-padding / 2) 0;
+    }
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all v.$main-transition-speed ease;
+    font-family: v.$main-font-family;
+    text-transform: uppercase;
+
+    &--more {
+        border: 1px solid v.$main-blue-color;
+        padding: 14px 40px;
+        font-size: 14px;
+        color: v.$main-blue-color;
+
+        &:hover {
+            background-color: v.$main-blue-color;
+            color: #fff;
+        }
+    }
+
+    &--submit {
+        border: 1px solid v.$main-blue-color;
+        padding: 14px 34px;
+        font-size: 14px;
+        align-self: flex-end;
+
+        &:hover {
+            background-color: v.$main-blue-color;
+            color: #fff;
+        }
+    }
+}
+
+.content {
+    &__title {
+        font-family: v.$secondary-font-family;
+        font-size: 44px;
+        font-weight: 700;
+        color: v.$main-blue-color;
+        text-align: center;
+        position: relative;
+        width: 100%;
+        text-transform: uppercase;
+        margin-bottom: 90px;
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 1px;
+            background-color: v.$main-blue-color;
+        }
+
+        @media screen and (max-width: 768px) {
+            font-size: 32px;
+            margin-bottom: 50px;
+        }
+    }
+}

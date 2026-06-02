@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monticello</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="icon" href="./assets/img/icons/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container flex-container">
+            <div class="logo">
+                <a href="#">
+                    <img src="./assets/img/icons/logo.svg" alt="Logo Company">
+                </a>
+            </div>
+            <nav class="nav">
+                <input type="checkbox" id="nav-burger" class="nav__burger burger">
+                <label for="nav-burger" class="burger__img"></label>
+                <ul class="menu">
+                    <li class="menu__item">
+                        <a href="#about" class="menu__link">ABOUT US</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#news" class="menu__link">NEWS</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#projects" class="menu__link">PROJECTS</a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#contact" class="menu__link">CONTACT</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="socials">
+                <a href="#" class="socials__link socials__link--facebook">
+                    <svg class="socials__icon" width="50" height="50" viewBox="0 0 50 50" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="25" cy="25" r="24.5" class="socials__svg-bg" />
+                        <path class="socials__svg-icon"
+                            d="M26.7256 15.5H29.0596V18.0312H27.7881C27.1 18.0312 26.5317 18.1514 26.1914 18.584C26.0273 18.7927 25.9528 19.0311 25.916 19.2549C25.8799 19.4743 25.875 19.7134 25.875 19.9443L25.8701 21.7109L25.8691 22.2119H29.0234L28.7549 24.7432H25.8701V34.9883H22.6221V24.7432H20.5V22.2129H22.6221V19.5928C22.6221 18.2089 22.9119 17.2099 23.5146 16.5547C24.0726 15.9482 24.9779 15.5521 26.4277 15.5049L26.7256 15.5Z" />
+                    </svg>
+                </a>
+                <a href="#" class="socials__link socials__link--twitter">
+                    <svg class="socials__icon" width="50" height="50" viewBox="0 0 50 50" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="25" cy="25" r="24.5" class="socials__svg-bg" />
+                        <path class="socials__svg-icon" fill-rule="evenodd" clip-rule="evenodd"
+                            d="M24.9095 21.6592L24.8699 21.0076C24.7511 19.3187 25.7938 17.7761 27.4438 17.1777C28.051 16.9649 29.0805 16.9383 29.7537 17.1245C30.0176 17.2043 30.5193 17.4702 30.8756 17.7096L31.5224 18.1485L32.2351 17.9224C32.6311 17.8027 33.1591 17.6032 33.3966 17.4702C33.621 17.3506 33.819 17.284 33.819 17.324C33.819 17.55 33.3307 18.3213 32.9215 18.7468C32.3671 19.3453 32.5255 19.3985 33.6475 18.9995C34.3206 18.7734 34.3338 18.7734 34.2018 19.0261C34.1226 19.1591 33.7134 19.6245 33.2778 20.0501C32.5387 20.7815 32.4991 20.8613 32.4991 21.473C32.4991 22.4172 32.0503 24.3853 31.6015 25.4624C30.77 27.4838 28.9881 29.5715 27.2062 30.6221C24.6984 32.0982 21.3589 32.4705 18.5475 31.6062C17.6103 31.3136 16 30.5689 16 30.436C16 30.396 16.4883 30.3428 17.0824 30.3296C18.3231 30.303 19.5638 29.9572 20.6197 29.3455L21.3326 28.92L20.5141 28.6407C19.3526 28.2417 18.3099 27.3242 18.0459 26.4598C17.9667 26.1805 17.9931 26.1672 18.7322 26.1672L19.4978 26.1539L18.851 25.8481C18.0855 25.4624 17.3859 24.8108 17.0427 24.1459C16.7919 23.6672 16.4752 22.457 16.5676 22.364C16.5939 22.3241 16.8712 22.4038 17.188 22.5102C18.0987 22.8427 18.2175 22.7629 17.6895 22.2044C16.6995 21.1937 16.396 19.691 16.8712 18.2681L17.0956 17.6298L17.9667 18.4942C19.7486 20.2362 21.8473 21.2735 24.2496 21.5794L24.9095 21.6592Z" />
+                    </svg>
+                </a>
+                <a href="#" class="socials__link socials__link--instagram">
+                    <svg class="socials__icon" width="50" height="50" viewBox="0 0 50 50" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="25" cy="25" r="24.5" class="socials__svg-bg" />
+                        <path class="socials__svg-icon"
+                            d="M25.0018 20.8978C22.7316 20.8978 20.9005 22.7293 20.9005 25C20.9005 27.2707 22.7316 29.1022 25.0018 29.1022C27.2719 29.1022 29.1031 27.2707 29.1031 25C29.1031 22.7293 27.2719 20.8978 25.0018 20.8978ZM25.0018 27.667C23.5347 27.667 22.3354 26.4709 22.3354 25C22.3354 23.5291 23.5312 22.333 25.0018 22.333C26.4724 22.333 27.6682 23.5291 27.6682 25C27.6682 26.4709 26.4688 27.667 25.0018 27.667ZM30.2274 20.73C30.2274 21.262 29.7991 21.6868 29.2708 21.6868C28.739 21.6868 28.3142 21.2584 28.3142 20.73C28.3142 20.2016 28.7426 19.7732 29.2708 19.7732C29.7991 19.7732 30.2274 20.2016 30.2274 20.73ZM32.9438 21.7011C32.8831 20.4194 32.5904 19.2841 31.6516 18.3487C30.7165 17.4133 29.5814 17.1205 28.2999 17.0562C26.9793 16.9813 23.0207 16.9813 21.7001 17.0562C20.4222 17.1169 19.2871 17.4097 18.3484 18.3451C17.4096 19.2805 17.1205 20.4158 17.0562 21.6975C16.9813 23.0185 16.9813 26.9779 17.0562 28.2989C17.1169 29.5806 17.4096 30.7159 18.3484 31.6513C19.2871 32.5867 20.4186 32.8795 21.7001 32.9438C23.0207 33.0187 26.9793 33.0187 28.2999 32.9438C29.5814 32.8831 30.7165 32.5903 31.6516 31.6513C32.5868 30.7159 32.8795 29.5806 32.9438 28.2989C33.0187 26.9779 33.0187 23.0221 32.9438 21.7011ZM31.2376 29.7163C30.9592 30.416 30.4202 30.9551 29.717 31.2372C28.664 31.6549 26.1654 31.5585 25.0018 31.5585C23.8381 31.5585 21.336 31.6513 20.2866 31.2372C19.5869 30.9587 19.048 30.4196 18.766 29.7163C18.3484 28.6631 18.4447 26.1639 18.4447 25C18.4447 23.8361 18.3519 21.3334 18.766 20.2837C19.0444 19.584 19.5834 19.0449 20.2866 18.7628C21.3395 18.3451 23.8381 18.4415 25.0018 18.4415C26.1654 18.4415 28.6676 18.3487 29.717 18.7628C30.4166 19.0413 30.9556 19.5804 31.2376 20.2837C31.6552 21.3369 31.5588 23.8361 31.5588 25C31.5588 26.1639 31.6552 28.6666 31.2376 29.7163Z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <section class="hero">
+            <div class="hero__slides">
+                <div class="hero__slide hero__slide--active">
+                    <div class="container flex-container">
+                        <div class="content hero__content">
+                            <h1 class="hero__headline">SIMPLE & MODERN</h1>
+                            <p class="hero__subtitle">WE MAKE THE WORLD BEAUTIFUL EVERYDAY</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__slide">
+                    <div class="container flex-container">
+                        <div class="content hero__content">
+                            <h1 class="hero__headline">SIMPLE & MODERN</h1>
+                            <p class="hero__subtitle">WE MAKE THE WORLD BEAUTIFUL EVERYDAY</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__slide">
+                    <div class="container flex-container">
+                        <div class="content hero__content">
+                            <h1 class="hero__headline">SIMPLE & MODERN</h1>
+                            <p class="hero__subtitle">WE MAKE THE WORLD BEAUTIFUL EVERYDAY</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__slide">
+                    <div class="container flex-container">
+                        <div class="content hero__content">
+                            <h1 class="hero__headline">SIMPLE & MODERN</h1>
+                            <p class="hero__subtitle">WE MAKE THE WORLD BEAUTIFUL EVERYDAY</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__slide">
+                    <div class="container flex-container">
+                        <div class="content hero__content">
+                            <h1 class="hero__headline">SIMPLE & MODERN</h1>
+                            <p class="hero__subtitle">WE MAKE THE WORLD BEAUTIFUL EVERYDAY</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__dots">
+                <button class="hero__dot hero__dot--active" data-slide="0" aria-label="Slide 1"></button>
+                <button class="hero__dot" data-slide="1" aria-label="Slide 2"></button>
+                <button class="hero__dot" data-slide="2" aria-label="Slide 3"></button>
+                <button class="hero__dot" data-slide="3" aria-label="Slide 4"></button>
+                <button class="hero__dot" data-slide="4" aria-label="Slide 5"></button>
+            </div>
+            <button class="btn btn--arrow" id="hero-scroll-btn" aria-label="Scroll down"></button>
+        </section>
+        <section id="about" class="projects section">
+            <article class="card">
+                <div class="container flex-container">
+                    <div class="content projects__content">
+                        <h2 class="content__title">WHAT WE DO</h2>
+                        <article class="card card--blue">
+                            <div class="card__img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                    alt="architecture" class="img">
+                            </div>
+                            <div class="card__info">
+                                <h3 class="content__subtitle">
+                                    <span class="content__subtitle__top">ONE WORLD</span>
+                                    <span class="content__subtitle__main">TRADE CENTER</span>
+                                </h3>
+                                <p class="content__text">Increasing prosperity in our lives can be accomplished by
+                                    having the right frame of mind. The truth is, our thoughts are very powerful.</p>
+                                <button class="btn btn--more">MORE DETAILS</button>
+                                <div class="content__address">
+                                    <img src="./assets/img/icons/location-blue.svg" alt="location" class="img card__img">
+                                    <address class="content__location"><i>New York City,</i>United States - 1776 feet
+                                    </address>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="card card--reverse">
+                            <div class="card__img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1531591022136-eb8b0da1e6d0?q=80&w=1112&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                    alt="architecture" class="img">
+                            </div>
+                            <div class="card__info">
+                                <h3 class="content__subtitle">
+                                    <span class="content__subtitle__top">INTERNATIONAL</span>
+                                    <span class="content__subtitle__main">COMMERCE CENTRE</span>
+                                </h3>
+                                <p class="content__text">Successful businesses have many things in common, today we’ll
+                                    look at the big ‘R’ of recognition and how a digital advertising network may help.
+                                </p>
+                                <button class="btn btn--more">MORE DETAILS</button>
+                                <div class="content__address">
+                                    <img src="./assets/img/icons/location-blue.svg" alt="location" class="img">
+                                    <address class="content__location"><i>Hong Kong</i> - 1588 feet</address>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <section id="news" class="news section">
+            <div class="container">
+                <div class="content news__content">
+                    <h2 class="content__title">LATEST NEWS</h2>
+                </div>
+                <div class="news__slider-wrapper">
+                    <button class="news__arrow news__arrow--prev" aria-label="Previous slide"></button>
+                    <div class="news__grid-viewport">
+                        <div class="news__grid">
+                            <div class="news__item">
+                                <img src="https://images.unsplash.com/photo-1522743791393-522312deeebf?q=80&w=758&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                    alt="architecture" class="news__img">
+                                <div class="card">
+                                    <div class="card__body">
+                                        <h3 class="card__title">SEE THE UNMATCHED BEAUTY OF THE GREAT.</h3>
+                                        <p class="card__text">Free directories: directories are perfect for customers
+                                            that
+                                            are
+                                            searching for...</p>
+                                    </div>
+                                    <a href="#" class="card__link">
+                                        <div>
+                                            <img src="./assets/img/alja_brun.svg" alt="Alja Brun" class="card__img">
+                                        </div>
+                                        <div>
+                                            <span class="author__name">ALJA BRUN</span>
+                                            <time datetime="2020-01-20" class="author__date">20 Jan 2020</time>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="news__item">
+                                <img src="https://images.unsplash.com/photo-1460574283810-2aab119d8511?q=80&w=863&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                    alt="architecture" class="news__img">
+                                <div class="card">
+                                    <div class="card__body">
+                                        <h3 class="card__title">EFFECTIVE ADVERTISING POINTERS.</h3>
+                                        <p class="card__text">Having a home based business is a wonderful asset to your
+                                            life...
+                                        </p>
+                                    </div>
+                                    <a href="#" class="card__link">
+                                        <div>
+                                            <img src="./assets/img/dominic_freeman.svg" alt="Dominic Freeman"
+                                                class="card__img">
+                                        </div>
+                                        <div>
+                                            <span class="author__name">DOMINIC FREEMAN</span>
+                                            <time datetime="2019-12-13" class="author__date">13 Dec 2019</time>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="news__item">
+                                <img src="https://images.unsplash.com/photo-1551038247-3d9af20df552?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                    alt="architecture" class="news__img">
+                                <div class="card">
+                                    <div class="card__body">
+                                        <h3 class="card__title">HYPNOTIZE YOURSELF INTO THE GHOST.</h3>
+                                        <p class="card__text">There are many things that are important to catalog
+                                            design...
+                                        </p>
+                                    </div>
+                                    <a href="#" class="card__link">
+                                        <div>
+                                            <img src="./assets/img/alice_ward.svg" alt="Alice Ward" class="card__img">
+                                        </div>
+                                        <div>
+                                            <span class="author__name">ALICE WARD</span>
+                                            <time datetime="2019-11-30" class="author__date">30 Nov 2019</time>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="news__item">
+                                <img src="https://images.unsplash.com/photo-1497334251732-c0eb68e26827?q=80&w=659&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                    alt="architecture" class="news__img">
+                                <div class="card">
+                                    <div class="card__body">
+                                        <h3 class="card__title">SEE THE UNMATCHED BEAUTY OF THE GREAT.</h3>
+                                        <p class="card__text">Free directories: directories are perfect for customers
+                                            that
+                                            are
+                                            searching for...</p>
+                                    </div>
+                                    <a href="#" class="card__link">
+                                        <div>
+                                            <img src="./assets/img/dominic_freeman.svg" alt="Dominic Freeman"
+                                                class="card__img">
+                                        </div>
+                                        <div>
+                                            <span class="author__name">DOMINIC FREEMAN</span>
+                                            <time datetime="2019-11-18" class="author__date">18 Nov 2019</time>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="news__item">
+                                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=800&auto=format&fit=crop"
+                                    alt="architecture" class="news__img">
+                                <div class="card">
+                                    <div class="card__body">
+                                        <h3 class="card__title">EFFECTIVE ADVERTISING POINTERS.</h3>
+                                        <p class="card__text">Having a home based business is a wonderful asset to your
+                                            life...
+                                        </p>
+                                    </div>
+                                    <a href="#" class="card__link">
+                                        <div>
+                                            <img src="./assets/img/alice_ward.svg" alt="Alice Ward" class="card__img">
+                                        </div>
+                                        <div>
+                                            <span class="author__name">ALICE WARD</span>
+                                            <time datetime="2019-11-05" class="author__date">05 Nov 2019</time>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="news__arrow news__arrow--next" aria-label="Next slide"></button>
+                </div>
+                <div class="news__dots">
+                    <button class="news__dot news__dot--active" data-slide="0" aria-label="News page 1"></button>
+                    <button class="news__dot" data-slide="1" aria-label="News page 2"></button>
+                    <button class="news__dot" data-slide="2" aria-label="News page 3"></button>
+                    <button class="news__dot" data-slide="3" aria-label="News page 4"></button>
+                    <button class="news__dot" data-slide="4" aria-label="News page 5"></button>
+                </div>
+            </div>
+        </section>
+        <section id="projects" class="gallery section">
+            <div class="container">
+                <div class="content gallery__content">
+                    <h2 class="content__title">GALLERY</h2>
+                </div>
+                <div class="gallery__items">
+                    <div class="gallery__item">
+                        <img src="https://images.unsplash.com/photo-1522517779552-6cf4c1f31ee3?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="architecture" class="gallery__img">
+                        <div class="gallery__zoom">
+                            <img src="./assets/img/icons/zoom_in.svg" alt="zoom">
+                        </div>
+                    </div>
+                    <div class="gallery__item">
+                        <img src="https://images.unsplash.com/photo-1565335474447-ef477f1f8bf5?q=80&w=877&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="architecture" class="gallery__img">
+                        <div class="gallery__zoom">
+                            <img src="./assets/img/icons/zoom_in.svg" alt="zoom">
+                        </div>
+                    </div>
+                    <div class="gallery__item">
+                        <img src="https://images.unsplash.com/photo-1520930528075-4ea5ead759f5?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="architecture" class="gallery__img">
+                        <div class="gallery__zoom">
+                            <img src="./assets/img/icons/zoom_in.svg" alt="zoom">
+                        </div>
+                    </div>
+                    <div class="gallery__item">
+                        <img src="https://images.unsplash.com/photo-1529307474719-3d0a417aaf8a?q=80&w=680&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="architecture" class="gallery__img">
+                        <div class="gallery__zoom">
+                            <img src="./assets/img/icons/zoom_in.svg" alt="zoom">
+                        </div>
+                    </div>
+                    <div class="gallery__item">
+                        <img src="https://images.unsplash.com/photo-1507097489474-c9212a8f8597?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="architecture" class="gallery__img">
+                        <div class="gallery__zoom">
+                            <img src="./assets/img/icons/zoom_in.svg" alt="zoom">
+                        </div>
+                    </div>
+                    <div class="gallery__item gallery__item--hidden">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=870&auto=format&fit=crop"
+                            alt="architecture" class="gallery__img">
+                        <div class="gallery__zoom">
+                            <img src="./assets/img/icons/zoom_in.svg" alt="zoom">
+                        </div>
+                    </div>
+                    <div class="gallery__item gallery__item--hidden">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=869&auto=format&fit=crop"
+                            alt="architecture" class="gallery__img">
+                        <div class="gallery__zoom">
+                            <img src="./assets/img/icons/zoom_in.svg" alt="zoom">
+                        </div>
+                    </div>
+                    <div class="gallery__item gallery__item--hidden">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=870&auto=format&fit=crop"
+                            alt="architecture" class="gallery__img">
+                        <div class="gallery__zoom">
+                            <img src="./assets/img/icons/zoom_in.svg" alt="zoom">
+                        </div>
+                    </div>
+                    <div class="gallery__item gallery__item--hidden">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=870&auto=format&fit=crop"
+                            alt="architecture" class="gallery__img">
+                        <div class="gallery__zoom">
+                            <img src="./assets/img/icons/zoom_in.svg" alt="zoom">
+                        </div>
+                    </div>
+                </div>
+                <button class="btn btn--more" id="gallery-see-more-btn">SEE MORE</button>
+            </div>
+        </section>
+        <section id="contact" class="contact section">
+            <div id="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12097.433282276587!2d-73.94903332890666!3d40.678125867451296!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25b7a701f4c75%3A0x868b4c7304f451f2!2sBrooklyn%2C%20NY!5e0!3m2!1sen!2sus!4v1780350000000!5m2!1sen!2sus" width="100%" height="100%" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="flex-container">
+                <h2 class="content__title">GET IN TOUCH</h2>
+                <div class="contact__col">
+                    <address class="footer__address">
+                        <div class="contact__row">
+                            <a href="https://www.google.com/maps/search/?api=1&query=91+Nolan+Extensions+Suite+670" target="_blank" rel="noopener noreferrer"
+                                class="footer__link footer__link--map">
+                                <img src="./assets/img/icons/location.svg" alt="location" class="img card__img">
+                                <span>91 Nolan Extensions Suite 670</span>
+                            </a>
+                        </div>
+                        <div class="contact__row">
+                            <a href="tel:+0013568682454" class="footer__link">
+                                <img src="./assets/img/icons/phone.svg" alt="phone" class="img card__img">
+                                <span>+001 356-868-2454</span>
+                            </a>
+                        </div>
+                        <div class="contact__row">
+                            <a href="mailto:montichello@service.com" class="footer__link">
+                                <img src="./assets/img/icons/inbox.svg" alt="inbox" class="img card__img">
+                                <span>montichello@service.com</span>
+                            </a>
+                        </div>
+                        <div class="contact__row">
+                            <span class="footer__link footer__link--hours">
+                                <img src="./assets/img/icons/clock.svg" alt="clock" class="img card__img">
+                                <span>From 07:05AM to 19:30PM</span>
+                            </span>
+                        </div>
+                    </address>
+                    <form action="#" method="POST" class="contact__form">
+                        <div class="contact__field">
+                            <input type="text" name="name" class="contact__input" placeholder="Mollie Medina" required>
+                        </div>
+                        <div class="contact__field">
+                            <input type="email" name="email" class="contact__input" placeholder="Email" required>
+                        </div>
+                        <button type="submit" class="btn btn--submit">SUBMIT</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="logo">
+                <a href="#">
+                    <img src="./assets/img/icons/logo.svg" alt="Logo Company">
+                </a>
+            </div>
+            <div class="socials">
+                <a href="#" class="socials__link socials__link--facebook">
+                    <svg class="socials__icon" width="50" height="50" viewBox="0 0 50 50" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="25" cy="25" r="24.5" class="socials__svg-bg" />
+                        <path class="socials__svg-icon"
+                            d="M26.7256 15.5H29.0596V18.0312H27.7881C27.1 18.0312 26.5317 18.1514 26.1914 18.584C26.0273 18.7927 25.9528 19.0311 25.916 19.2549C25.8799 19.4743 25.875 19.7134 25.875 19.9443L25.8701 21.7109L25.8691 22.2119H29.0234L28.7549 24.7432H25.8701V34.9883H22.6221V24.7432H20.5V22.2129H22.6221V19.5928C22.6221 18.2089 22.9119 17.2099 23.5146 16.5547C24.0726 15.9482 24.9779 15.5521 26.4277 15.5049L26.7256 15.5Z" />
+                    </svg>
+                </a>
+                <a href="#" class="socials__link socials__link--twitter">
+                    <svg class="socials__icon" width="50" height="50" viewBox="0 0 50 50" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="25" cy="25" r="24.5" class="socials__svg-bg" />
+                        <path class="socials__svg-icon" fill-rule="evenodd" clip-rule="evenodd"
+                            d="M24.9095 21.6592L24.8699 21.0076C24.7511 19.3187 25.7938 17.7761 27.4438 17.1777C28.051 16.9649 29.0805 16.9383 29.7537 17.1245C30.0176 17.2043 30.5193 17.4702 30.8756 17.7096L31.5224 18.1485L32.2351 17.9224C32.6311 17.8027 33.1591 17.6032 33.3966 17.4702C33.621 17.3506 33.819 17.284 33.819 17.324C33.819 17.55 33.3307 18.3213 32.9215 18.7468C32.3671 19.3453 32.5255 19.3985 33.6475 18.9995C34.3206 18.7734 34.3338 18.7734 34.2018 19.0261C34.1226 19.1591 33.7134 19.6245 33.2778 20.0501C32.5387 20.7815 32.4991 20.8613 32.4991 21.473C32.4991 22.4172 32.0503 24.3853 31.6015 25.4624C30.77 27.4838 28.9881 29.5715 27.2062 30.6221C24.6984 32.0982 21.3589 32.4705 18.5475 31.6062C17.6103 31.3136 16 30.5689 16 30.436C16 30.396 16.4883 30.3428 17.0824 30.3296C18.3231 30.303 19.5638 29.9572 20.6197 29.3455L21.3326 28.92L20.5141 28.6407C19.3526 28.2417 18.3099 27.3242 18.0459 26.4598C17.9667 26.1805 17.9931 26.1672 18.7322 26.1672L19.4978 26.1539L18.851 25.8481C18.0855 25.4624 17.3859 24.8108 17.0427 24.1459C16.7919 23.6672 16.4752 22.457 16.5676 22.364C16.5939 22.3241 16.8712 22.4038 17.188 22.5102C18.0987 22.8427 18.2175 22.7629 17.6895 22.2044C16.6995 21.1937 16.396 19.691 16.8712 18.2681L17.0956 17.6298L17.9667 18.4942C19.7486 20.2362 21.8473 21.2735 24.2496 21.5794L24.9095 21.6592Z" />
+                    </svg>
+                </a>
+                <a href="#" class="socials__link socials__link--instagram">
+                    <svg class="socials__icon" width="50" height="50" viewBox="0 0 50 50" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="25" cy="25" r="24.5" class="socials__svg-bg" />
+                        <path class="socials__svg-icon"
+                            d="M25.0018 20.8978C22.7316 20.8978 20.9005 22.7293 20.9005 25C20.9005 27.2707 22.7316 29.1022 25.0018 29.1022C27.2719 29.1022 29.1031 27.2707 29.1031 25C29.1031 22.7293 27.2719 20.8978 25.0018 20.8978ZM25.0018 27.667C23.5347 27.667 22.3354 26.4709 22.3354 25C22.3354 23.5291 23.5312 22.333 25.0018 22.333C26.4724 22.333 27.6682 23.5291 27.6682 25C27.6682 26.4709 26.4688 27.667 25.0018 27.667ZM30.2274 20.73C30.2274 21.262 29.7991 21.6868 29.2708 21.6868C28.739 21.6868 28.3142 21.2584 28.3142 20.73C28.3142 20.2016 28.7426 19.7732 29.2708 19.7732C29.7991 19.7732 30.2274 20.2016 30.2274 20.73ZM32.9438 21.7011C32.8831 20.4194 32.5904 19.2841 31.6516 18.3487C30.7165 17.4133 29.5814 17.1205 28.2999 17.0562C26.9793 16.9813 23.0207 16.9813 21.7001 17.0562C20.4222 17.1169 19.2871 17.4097 18.3484 18.3451C17.4096 19.2805 17.1205 20.4158 17.0562 21.6975C16.9813 23.0185 16.9813 26.9779 17.0562 28.2989C17.1169 29.5806 17.4096 30.7159 18.3484 31.6513C19.2871 32.5867 20.4186 32.8795 21.7001 32.9438C23.0207 33.0187 26.9793 33.0187 28.2999 32.9438C29.5814 32.8831 30.7165 32.5903 31.6516 31.6513C32.5868 30.7159 32.8795 29.5806 32.9438 28.2989C33.0187 26.9779 33.0187 23.0221 32.9438 21.7011ZM31.2376 29.7163C30.9592 30.416 30.4202 30.9551 29.717 31.2372C28.664 31.6549 26.1654 31.5585 25.0018 31.5585C23.8381 31.5585 21.336 31.6513 20.2866 31.2372C19.5869 30.9587 19.048 30.4196 18.766 29.7163C18.3484 28.6631 18.4447 26.1639 18.4447 25C18.4447 23.8361 18.3519 21.3334 18.766 20.2837C19.0444 19.584 19.5834 19.0449 20.2866 18.7628C21.3395 18.3451 23.8381 18.4415 25.0018 18.4415C26.1654 18.4415 28.6676 18.3487 29.717 18.7628C30.4166 19.0413 30.9556 19.5804 31.2376 20.2837C31.6552 21.3369 31.5588 23.8361 31.5588 25C31.5588 26.1639 31.6552 28.6666 31.2376 29.7163Z" />
+                    </svg>
+                </a>
+            </div>
+            <p class="footer__copyright">Copyrights © 2020 Montichello</p>
+        </div>
+    </footer>
+    <div id="gallery-lightbox" class="lightbox">
+        <button class="lightbox__close" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox__arrow lightbox__arrow--prev" aria-label="Previous image">&#10094;</button>
+        <div class="lightbox__content">
+            <img id="lightbox-img" src="" alt="high resolution gallery image">
+            <div id="lightbox-caption" class="lightbox__caption"></div>
+        </div>
+        <button class="lightbox__arrow lightbox__arrow--next" aria-label="Next image">&#10095;</button>
+    </div>
+    <div id="project-details-modal" class="modal">
+        <div class="modal__content">
+            <button class="modal__close" aria-label="Close details modal">&times;</button>
+            <img class="modal__img" src="" alt="Project Image">
+            <h3 class="modal__subtitle">
+                <span class="modal__subtitle__top"></span>
+                <span class="modal__subtitle__main"></span>
+            </h3>
+            <p class="modal__text"></p>
+            <div class="modal__location">
+                <img src="./assets/img/icons/location-blue.svg" alt="location">
+                <address class="modal__address"></address>
+            </div>
+        </div>
+    </div>
+    <script src="./js/main.js"></script>
+</body>
+</html>

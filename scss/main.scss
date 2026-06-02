@@ -1,0 +1,57 @@
+@use 'normalize';
+@use 'vars' as v;
+@use 'fonts';
+@use 'keyframes';
+@use 'components';
+@use 'header';
+@use 'hero';
+@use 'about';
+@use 'news';
+@use 'gallery';
+@use 'contact';
+@use 'footer';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: v.$main-font-family;
+    font-weight: 400;
+    font-size: v.$main-font-size;
+    color: v.$main-font-color;
+    min-height: 100vh;
+    line-height: v.$main-line-height;
+    background-color: #fff;
+    overflow-x: hidden;
+}
+
+ul,
+ol {
+    list-style: none;
+    padding-left: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    max-width: v.$container-width;
+    margin: 0 auto;
+    padding: 0 15px;
+    width: 100%;
+}

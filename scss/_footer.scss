@@ -1,0 +1,33 @@
+@use 'vars' as v;
+
+.footer {
+    padding: 200px 0 50px;
+    color: #fff;
+    background:
+        url('../assets/img/footer_bg.svg') no-repeat center / cover,
+        linear-gradient(135deg, #4489ff 0%, #613fff 100%);
+
+    .container {
+        display: grid;
+        grid-template-columns: auto auto;
+        row-gap: 40px;
+        justify-content: space-between;
+        align-items: center;
+
+        @media screen and (max-width: 576px) {
+            grid-template-columns: 1fr;
+            text-align: center;
+            justify-items: center;
+        }
+    }
+
+    &__copyright {
+        grid-column: 1 / 3;
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.7);
+
+        @media screen and (max-width: 576px) {
+            grid-column: 1;
+        }
+    }
+}
